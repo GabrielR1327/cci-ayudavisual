@@ -1,0 +1,17 @@
+﻿
+
+/* PRIMARY LAYOUT ELEMENTS   
+----------------------------------------------------------*/
+
+.main {
+    padding: 0px 12px;
+    margin: 12px 8px 8px 8px;
+    min-height: 420px;
+}
+
+
+            #navbarNav ul li a:hover {
+                background-color: maroon;
+                color: #cfdbe6;
+                text-decoration: none;
+            }
