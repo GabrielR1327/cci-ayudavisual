@@ -1,4 +1,4 @@
-﻿<%@ Page Title="Home Page" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="Default.aspx.cs" Inherits="AyudaVisualCalidad._Default" %>
+﻿<%@ Page Title="CCI Calidad v.1.1" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="Default.aspx.cs" Inherits="AyudaVisualCalidad._Default" %>
 
 <%@ Register Assembly="AjaxControlToolkit" Namespace="AjaxControlToolkit" TagPrefix="ajaxToolkit" %>
 
@@ -121,7 +121,7 @@
                                                <asp:DropDownList ID="drpUserQA" runat="server"></asp:DropDownList>
                                            </td>
                                             <td>
-                                                <asp:Button ID="btnLiberar" Text="Liberar" runat="server" OnClick="btnLiberar_Click" />
+                                                <asp:Button ID="btnLiberar" Text="Liberar" runat="server" OnClick="btnLiberar_Click"  OnClientClick="return confirm('¿Está seguro de liberar este lote?');"/>
                                             </td>
                                         </tr>
                                     </table>
